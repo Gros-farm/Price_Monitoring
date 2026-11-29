@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T15:15:27.632098+00:00",
+  "updatedAt": "2026-11-29T20:17:07.814893+00:00",
   "stores": {
     "auchan": {
       "status": "success",
-      "checkedAt": "2026-11-29T15:15:27.632050+00:00",
+      "checkedAt": "2026-11-29T20:17:07.814837+00:00",
       "name": "Ашан",
       "source": "auchan.ru",
       "provider": {
@@ -11,10 +11,10 @@
         "name": "Ашан напрямую",
         "source": "auchan.ru"
       },
-      "started_at": "2026-11-29T15:14:41.106781+00:00",
+      "started_at": "2026-11-29T20:16:17.370051+00:00",
       "output_file": "data/auchan-products.json",
       "product_count": 108,
-      "source_updated_at": "2026-11-29T15:15:27.548002+00:00",
+      "source_updated_at": "2026-11-29T20:17:07.727900+00:00",
       "providers_attempted": [
         {
           "id": "direct",
@@ -26,7 +26,7 @@
     }
   },
   "egress": {
-    "checkedAt": "2026-11-29T15:14:37.085583+00:00",
+    "checkedAt": "2026-11-29T20:16:12.808150+00:00",
     "mode": "server",
     "proxy": "",
     "httpProxy": "",
@@ -34,7 +34,7 @@
     "externalIp": {
       "status": "ok",
       "httpStatus": 200,
-      "body": "52.234.1.102"
+      "body": "20.163.32.242"
     },
     "targets": {
       "5ka": {

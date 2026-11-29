@@ -2,7 +2,7 @@
   "storeId": "auchan",
   "source": "auchan.ru",
   "sourceUrl": "https://www.auchan.ru/",
-  "updatedAt": "2026-11-29T15:15:27.548002+00:00",
+  "updatedAt": "2026-11-29T20:17:07.727900+00:00",
   "notice": "Ашан: загружено 108 позиций с сайта.",
   "products": [
     {
@@ -78,21 +78,6 @@
         79.19,
         79.99,
         79.99
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-tomat-kokteylnyy-krasn-350gr",
-      "name": "Томаты коктейльные красные на ветке, 350 г",
-      "category": "Овощи",
-      "price": 159.99,
-      "history": [
-        166.39,
-        164.79,
-        161.59,
-        159.99,
-        158.39,
-        159.99,
-        159.99
       ]
     },
     {
@@ -228,6 +213,21 @@
         178.19,
         179.99,
         179.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-tomat-kokteylnyy-krasn-350gr",
+      "name": "Томаты коктейльные красные на ветке, 350 г",
+      "category": "Овощи",
+      "price": 159.99,
+      "history": [
+        166.39,
+        164.79,
+        161.59,
+        159.99,
+        158.39,
+        159.99,
+        159.99
       ]
     },
     {
@@ -441,51 +441,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-redka-krasnaya-ves",
-      "name": "Редька красная, вес",
-      "category": "Овощи",
-      "price": 119.97,
-      "history": [
-        124.77,
-        123.57,
-        121.17,
-        119.97,
-        118.77,
-        119.97,
-        119.97
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-tykva-oranzhevaya-kruglaya-ves",
-      "name": "Тыква Оранжевая круглая, вес",
-      "category": "Овощи",
-      "price": 95.97,
-      "history": [
-        99.81,
-        98.85,
-        96.93,
-        95.97,
-        95.01,
-        95.97,
-        95.97
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-kukuruza-upakovka-sht",
-      "name": "Кукуруза вареная, 500 г",
-      "category": "Овощи",
-      "price": 159.99,
-      "history": [
-        166.39,
-        164.79,
-        161.59,
-        159.99,
-        158.39,
-        159.99,
-        159.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-1apusta-brokkoli-ves",
       "name": "Капуста Брокколи, вес",
       "category": "Овощи",
@@ -498,6 +453,21 @@
         277.17,
         279.97,
         279.97
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-redka-krasnaya-ves",
+      "name": "Редька красная, вес",
+      "category": "Овощи",
+      "price": 119.97,
+      "history": [
+        124.77,
+        123.57,
+        121.17,
+        119.97,
+        118.77,
+        119.97,
+        119.97
       ]
     },
     {
@@ -531,6 +501,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-kukuruza-upakovka-sht",
+      "name": "Кукуруза вареная, 500 г",
+      "category": "Овощи",
+      "price": 159.99,
+      "history": [
+        166.39,
+        164.79,
+        161.59,
+        159.99,
+        158.39,
+        159.99,
+        159.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-kartofel-belyy-mytyy-ves",
       "name": "Картофель белый мытый, вес",
       "category": "Овощи",
@@ -546,18 +531,18 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-imbir-200-g",
-      "name": "Имбирь, 200 г",
+      "id": "auchan-https---www-auchan-ru-product-kartofel-belarus-3kg",
+      "name": "Картофель NovoVita Беларусь, 3 кг",
       "category": "Овощи",
-      "price": 119.97,
+      "price": 199.97,
       "history": [
-        124.77,
-        123.57,
-        121.17,
-        119.97,
-        118.77,
-        119.97,
-        119.97
+        207.97,
+        205.97,
+        201.97,
+        199.97,
+        197.97,
+        199.97,
+        199.97
       ]
     },
     {
@@ -588,6 +573,21 @@
         142.53,
         143.97,
         143.97
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-imbir-200-g",
+      "name": "Имбирь, 200 г",
+      "category": "Овощи",
+      "price": 119.97,
+      "history": [
+        124.77,
+        123.57,
+        121.17,
+        119.97,
+        118.77,
+        119.97,
+        119.97
       ]
     },
     {
@@ -1056,21 +1056,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-ananas-kitay-ves",
-      "name": "Ананас Китай, вес",
-      "category": "Фрукты",
-      "price": 339.99,
-      "history": [
-        353.59,
-        350.19,
-        343.39,
-        339.99,
-        336.59,
-        339.99,
-        339.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-zp-ananas-medovyy-1-sht",
       "name": "Ананас десертный АШАН Золотая птица спелый Коста-Рика, шт",
       "category": "Фрукты",
@@ -1083,6 +1068,21 @@
         395.99,
         399.99,
         399.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-ananas-kitay-ves",
+      "name": "Ананас Китай, вес",
+      "category": "Фрукты",
+      "price": 339.99,
+      "history": [
+        353.59,
+        350.19,
+        343.39,
+        339.99,
+        336.59,
+        339.99,
+        339.99
       ]
     },
     {
@@ -1176,6 +1176,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-vinograd-belyy-kish-mish-ves",
+      "name": "Виноград Киш-миш белый, вес",
+      "category": "Фрукты",
+      "price": 189.99,
+      "history": [
+        197.59,
+        195.69,
+        191.89,
+        189.99,
+        188.09,
+        189.99,
+        189.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-vinograd-star-krimson-kg-ves",
       "name": "Виноград Шайн Мускат, вес",
       "category": "Фрукты",
@@ -1233,21 +1248,6 @@
         261.33,
         263.97,
         263.97
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-vinograd-napoleon-ves",
-      "name": "Виноград Черный сапфир, вес",
-      "category": "Фрукты",
-      "price": 399.97,
-      "history": [
-        415.97,
-        411.97,
-        403.97,
-        399.97,
-        395.97,
-        399.97,
-        399.97
       ]
     },
     {
@@ -1461,6 +1461,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-yagodnyy-miks-golubika-klubnika-malina-150-g",
+      "name": "Ягодный микс голубика клубника малина мини, 150 г",
+      "category": "Ягоды",
+      "price": 399.99,
+      "history": [
+        415.99,
+        411.99,
+        403.99,
+        399.99,
+        395.99,
+        399.99,
+        399.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-brusnika-125g",
       "name": "Брусника, 125 г",
       "category": "Ягоды",
@@ -1491,18 +1506,18 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-yagodnyy-miks-golubika-klubnika-malina-150-g",
-      "name": "Ягодный микс голубика клубника малина мини, 150 г",
+      "id": "auchan-https---www-auchan-ru-product-klubnika-serdce-1-sht",
+      "name": "Клубника Сердце, 340 г",
       "category": "Ягоды",
-      "price": 399.99,
+      "price": 869.99,
       "history": [
-        415.99,
-        411.99,
-        403.99,
-        399.99,
-        395.99,
-        399.99,
-        399.99
+        904.79,
+        896.09,
+        878.69,
+        869.99,
+        861.29,
+        869.99,
+        869.99
       ]
     },
     {
@@ -1521,21 +1536,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-klubnika-serdce-1-sht",
-      "name": "Клубника Сердце, 340 г",
-      "category": "Ягоды",
-      "price": 869.99,
-      "history": [
-        904.79,
-        896.09,
-        878.69,
-        869.99,
-        861.29,
-        869.99,
-        869.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-golubika-gigant-200g-artfrut",
       "name": "Голубика «Артфрут» гигантская Перу, 200 г",
       "category": "Ягоды",
@@ -1551,6 +1551,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-yagod-miks-serd-klub-gol-200g",
+      "name": "Микс ягодный клубника голубика, 200 г",
+      "category": "Ягоды",
+      "price": 569.99,
+      "history": [
+        592.79,
+        587.09,
+        575.69,
+        569.99,
+        564.29,
+        569.99,
+        569.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-ezhevika-upakovka-sht",
       "name": "Ежевика, 125 г",
       "category": "Ягоды",
@@ -1563,6 +1578,21 @@
         366.29,
         369.99,
         369.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-golubika-serdce-125gr",
+      "name": "Голубика, 125 г",
+      "category": "Ягоды",
+      "price": 349.99,
+      "history": [
+        363.99,
+        360.49,
+        353.49,
+        349.99,
+        346.49,
+        349.99,
+        349.99
       ]
     },
     {
@@ -1593,36 +1623,6 @@
         791.99,
         799.99,
         799.99
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-yagod-miks-serd-klub-gol-200g",
-      "name": "Микс ягодный клубника голубика, 200 г",
-      "category": "Ягоды",
-      "price": 569.99,
-      "history": [
-        592.79,
-        587.09,
-        575.69,
-        569.99,
-        564.29,
-        569.99,
-        569.99
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-golubika-serdce-125gr",
-      "name": "Голубика, 125 г",
-      "category": "Ягоды",
-      "price": 349.99,
-      "history": [
-        363.99,
-        360.49,
-        353.49,
-        349.99,
-        346.49,
-        349.99,
-        349.99
       ]
     }
   ]
