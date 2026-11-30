@@ -2,7 +2,7 @@
   "storeId": "auchan",
   "source": "auchan.ru",
   "sourceUrl": "https://www.auchan.ru/",
-  "updatedAt": "2026-11-30T03:22:50.391272+00:00",
+  "updatedAt": "2026-11-30T09:23:48.452525+00:00",
   "notice": "Ашан: загружено 120 позиций с сайта.",
   "products": [
     {
@@ -93,21 +93,6 @@
         197.97,
         199.97,
         199.97
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-kartofel-sladkiybatat-ves",
-      "name": "Картофель сладкий батат, вес",
-      "category": "Овощи",
-      "price": 149.99,
-      "history": [
-        155.99,
-        154.49,
-        151.49,
-        149.99,
-        148.49,
-        149.99,
-        149.99
       ]
     },
     {
@@ -291,8 +276,8 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-tomat-na-vetke-elerno-450-g",
-      "name": "Томаты на ветке Эльерно, 450 г",
+      "id": "auchan-https---www-auchan-ru-product-tomaty-cherri-vau-na-vetke-200",
+      "name": "Томаты Черри на ветке, 200 г",
       "category": "Овощи",
       "price": 199.99,
       "history": [
@@ -306,8 +291,8 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-tomaty-cherri-vau-na-vetke-200",
-      "name": "Томаты Черри на ветке, 200 г",
+      "id": "auchan-https---www-auchan-ru-product-tomat-na-vetke-elerno-450-g",
+      "name": "Томаты на ветке Эльерно, 450 г",
       "category": "Овощи",
       "price": 199.99,
       "history": [
@@ -351,21 +336,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-tomat-rozovyy-azerbaydzhan-ves",
-      "name": "Томаты розовые Азербайджан, вес",
-      "category": "Овощи",
-      "price": 239.97,
-      "history": [
-        249.57,
-        247.17,
-        242.37,
-        239.97,
-        237.57,
-        239.97,
-        239.97
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-tomaty-cherri-zelennyy-standart-slivka-konfetto-250-g",
       "name": "Томаты черри Сладкая ягода, 200 г",
       "category": "Овощи",
@@ -381,6 +351,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-tomat-rozovyy-azerbaydzhan-ves",
+      "name": "Томаты розовые Азербайджан, вес",
+      "category": "Овощи",
+      "price": 239.97,
+      "history": [
+        249.57,
+        247.17,
+        242.37,
+        239.97,
+        237.57,
+        239.97,
+        239.97
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-kp-morkov-mytaya-fas-1kg",
       "name": "Морковь мытая АШАН Красная птица, 1 кг",
       "category": "Овощи",
@@ -393,21 +378,6 @@
         55.41,
         55.97,
         55.97
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-ogurec-bakinskiy-300-g",
-      "name": "Огурцы Бакинские, 300 г",
-      "category": "Овощи",
-      "price": 343.97,
-      "history": [
-        357.73,
-        354.29,
-        347.41,
-        343.97,
-        340.53,
-        343.97,
-        343.97
       ]
     },
     {
@@ -456,18 +426,33 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-ogurec-korotkoplodnyy-glad-385",
-      "name": "Огурец короткоплодный гладкий, 385 г",
+      "id": "auchan-https---www-auchan-ru-product-kartofel-sladkiybatat-ves",
+      "name": "Картофель сладкий батат, вес",
       "category": "Овощи",
-      "price": 143.97,
+      "price": 159.97,
       "history": [
-        149.73,
-        148.29,
-        145.41,
-        143.97,
-        142.53,
-        143.97,
-        143.97
+        166.37,
+        164.77,
+        161.57,
+        159.97,
+        158.37,
+        159.97,
+        159.97
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-ogurec-bakinskiy-300-g",
+      "name": "Огурцы Бакинские, 300 г",
+      "category": "Овощи",
+      "price": 343.97,
+      "history": [
+        357.73,
+        354.29,
+        347.41,
+        343.97,
+        340.53,
+        343.97,
+        343.97
       ]
     },
     {
@@ -578,6 +563,21 @@
     {
       "id": "auchan-https---www-auchan-ru-product-kartofel-belyy-setka-3kg",
       "name": "Картофель белый сетка, 3 кг",
+      "category": "Овощи",
+      "price": 179.99,
+      "history": [
+        187.19,
+        185.39,
+        181.79,
+        179.99,
+        178.19,
+        179.99,
+        179.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-kartofel-krasnyy-setka-3kg",
+      "name": "Картофель красный сетка, 3 кг",
       "category": "Овощи",
       "price": 179.99,
       "history": [
@@ -729,15 +729,15 @@
       "id": "auchan-https---www-auchan-ru-product-vinograd-chernyy-kish-mish-ves",
       "name": "Виноград Киш-миш черный, вес",
       "category": "Фрукты",
-      "price": 199.99,
+      "price": 229.99,
       "history": [
-        207.99,
-        205.99,
-        201.99,
-        199.99,
-        197.99,
-        199.99,
-        199.99
+        239.19,
+        236.89,
+        232.29,
+        229.99,
+        227.69,
+        229.99,
+        229.99
       ]
     },
     {
@@ -1056,21 +1056,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-ananas-kitay-ves",
-      "name": "Ананас Китай, вес",
-      "category": "Фрукты",
-      "price": 339.99,
-      "history": [
-        353.59,
-        350.19,
-        343.39,
-        339.99,
-        336.59,
-        339.99,
-        339.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-zp-ananas-medovyy-1-sht",
       "name": "Ананас десертный АШАН Золотая птица спелый Коста-Рика, шт",
       "category": "Фрукты",
@@ -1086,6 +1071,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-ananas-kitay-ves",
+      "name": "Ананас Китай, вес",
+      "category": "Фрукты",
+      "price": 339.99,
+      "history": [
+        353.59,
+        350.19,
+        343.39,
+        339.99,
+        336.59,
+        339.99,
+        339.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-persik-ves",
       "name": "Персики, вес",
       "category": "Фрукты",
@@ -1098,21 +1098,6 @@
         692.99,
         699.99,
         699.99
-      ]
-    },
-    {
-      "id": "auchan-https---www-auchan-ru-product-persik-ploskiy-ves",
-      "name": "Персики плоские, вес",
-      "category": "Фрукты",
-      "price": 349.99,
-      "history": [
-        363.99,
-        360.49,
-        353.49,
-        349.99,
-        346.49,
-        349.99,
-        349.99
       ]
     },
     {
@@ -1461,21 +1446,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-yagodnyy-miks-golubika-klubnika-malina-150-g",
-      "name": "Ягодный микс голубика клубника малина мини, 150 г",
-      "category": "Ягоды",
-      "price": 399.99,
-      "history": [
-        415.99,
-        411.99,
-        403.99,
-        399.99,
-        395.99,
-        399.99,
-        399.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-brusnika-125g",
       "name": "Брусника, 125 г",
       "category": "Ягоды",
@@ -1491,18 +1461,18 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-klubnika-serdce-1-sht",
-      "name": "Клубника Сердце, 340 г",
+      "id": "auchan-https---www-auchan-ru-product-yagodnyy-miks-golubika-klubnika-malina-150-g",
+      "name": "Ягодный микс голубика клубника малина мини, 150 г",
       "category": "Ягоды",
-      "price": 869.99,
+      "price": 399.99,
       "history": [
-        904.79,
-        896.09,
-        878.69,
-        869.99,
-        861.29,
-        869.99,
-        869.99
+        415.99,
+        411.99,
+        403.99,
+        399.99,
+        395.99,
+        399.99,
+        399.99
       ]
     },
     {
@@ -1521,6 +1491,21 @@
       ]
     },
     {
+      "id": "auchan-https---www-auchan-ru-product-klubnika-serdce-1-sht",
+      "name": "Клубника Сердце, 340 г",
+      "category": "Ягоды",
+      "price": 869.99,
+      "history": [
+        904.79,
+        896.09,
+        878.69,
+        869.99,
+        861.29,
+        869.99,
+        869.99
+      ]
+    },
+    {
       "id": "auchan-https---www-auchan-ru-product-golubika-gigant-200g-artfrut",
       "name": "Голубика «Артфрут» гигантская Перу, 200 г",
       "category": "Ягоды",
@@ -1533,6 +1518,21 @@
         494.99,
         499.99,
         499.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-yagod-miks-serd-klub-gol-200g",
+      "name": "Микс ягодный клубника голубика, 200 г",
+      "category": "Ягоды",
+      "price": 569.99,
+      "history": [
+        592.79,
+        587.09,
+        575.69,
+        569.99,
+        564.29,
+        569.99,
+        569.99
       ]
     },
     {
@@ -1566,21 +1566,6 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-ezhevika-upakovka-sht",
-      "name": "Ежевика, 125 г",
-      "category": "Ягоды",
-      "price": 369.99,
-      "history": [
-        384.79,
-        381.09,
-        373.69,
-        369.99,
-        366.29,
-        369.99,
-        369.99
-      ]
-    },
-    {
       "id": "auchan-https---www-auchan-ru-product-chereshnya-250gr",
       "name": "Черешня, 250 г",
       "category": "Ягоды",
@@ -1596,18 +1581,18 @@
       ]
     },
     {
-      "id": "auchan-https---www-auchan-ru-product-yagod-miks-serd-klub-gol-200g",
-      "name": "Микс ягодный клубника голубика, 200 г",
+      "id": "auchan-https---www-auchan-ru-product-ezhevika-upakovka-sht",
+      "name": "Ежевика, 125 г",
       "category": "Ягоды",
-      "price": 569.99,
+      "price": 369.99,
       "history": [
-        592.79,
-        587.09,
-        575.69,
-        569.99,
-        564.29,
-        569.99,
-        569.99
+        384.79,
+        381.09,
+        373.69,
+        369.99,
+        366.29,
+        369.99,
+        369.99
       ]
     },
     {
@@ -1803,6 +1788,21 @@
         257.39,
         259.99,
         259.99
+      ]
+    },
+    {
+      "id": "auchan-https---www-auchan-ru-product-salat-miks-4-vida-75gr",
+      "name": "Смесь салатная «Мистер Грин» Микс рукола триплекс экспертайз мангольд, 75 г",
+      "category": "Зелень",
+      "price": 119.99,
+      "history": [
+        124.79,
+        123.59,
+        121.19,
+        119.99,
+        118.79,
+        119.99,
+        119.99
       ]
     }
   ]
